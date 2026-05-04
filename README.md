@@ -33,7 +33,7 @@ When no smoke is detected:
 
 ## Circuit Diagram
 
-![Circuit](images/smoke.png)
+![Circuit](./smoke.png)
 
 ## Code
 
